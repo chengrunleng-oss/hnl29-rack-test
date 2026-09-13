@@ -1,0 +1,64 @@
+{
+    "target": "kasli_soc",
+    "min_artiq_version": "7.0",
+    "variant": "hnl29",
+    "hw_rev": "v1.2",
+    "base": "standalone",
+    "core_addr": "192.168.1.74",
+    "peripherals": [
+        {
+            "type": "urukul",
+            "dds": "ad9910",
+            "ports": [0, 1],
+            "clk_sel": 2,
+            "proto_rev": 9
+        },
+        {
+            "type": "urukul",
+            "dds": "ad9910",
+            "ports": [2, 3],
+            "clk_sel": 2,
+            "proto_rev": 9
+        },
+        {
+            "type": "urukul",
+            "dds": "ad9912",
+            "ports": [4, 5],
+            "clk_sel": 2,
+            "proto_rev": 9
+        },
+        {
+            "type": "urukul",
+            "dds": "ad9912",
+            "ports": [6, 7],
+            "clk_sel": 2,
+            "proto_rev": 9
+        },
+        {
+            "type": "dio",
+            "board": "DIO_SMA",
+            "ports": [8],
+            "edge_counter": true,
+            "bank_direction_low": "input",
+            "bank_direction_high": "input"
+        },
+        {
+            "type": "dio",
+            "board": "DIO_SMA",
+            "ports": [9],
+            "bank_direction_low": "output",
+            "bank_direction_high": "output"
+        },
+        {
+            "type": "dio",
+            "board": "DIO_SMA",
+            "ports": [10],
+            "bank_direction_low": "output",
+            "bank_direction_high": "output"
+        },
+        {
+            "type": "zotino",
+            "ports": [11]
+        }
+    ]
+}

@@ -1,0 +1,77 @@
+DDS_ID_Probe cross-probe report 2026-09-12 19:26:27
+cross-probe of 12 DDS channels (6 declared AD9912, 6 declared AD9910)
+   [ 0] dds_lc1_trap_RF            urukul3_ch1   declared=AD9912
+   [ 1] dds_lc1_622                urukul0_ch0   declared=AD9910
+   [ 2] dds_lc1_350                urukul0_ch1   declared=AD9910
+   [ 3] dds_lc1_895                urukul0_ch2   declared=AD9910
+   [ 4] dds_lc1_646center          urukul1_ch0   declared=AD9910
+   [ 5] dds_lc1_646det             urukul1_ch1   declared=AD9910
+   [ 6] dds_lc1_646op              urukul0_ch3   declared=AD9910
+   [ 7] dds_lc1_646AUX             urukul2_ch1   declared=AD9912
+   [ 8] dds_EMM_mod                urukul3_ch0   declared=AD9912
+   [ 9] dds_lc1_848_AOM2           urukul2_ch0   declared=AD9912
+   [10] dds_646_extraAUX           urukul3_ch2   declared=AD9912
+   [11] dds_lc1_804switchAOM       urukul3_ch3   declared=AD9912
+IO_UPDATE implementation in use: RegIOUpdate
+=== cross-probe start ===
+   --> dds_lc1_trap_RF            urukul3_ch1   declared=AD9912
+       chip_select=5
+       AD9912 proto: prodid=0xFFFF  no answer as AD9912
+       AD9910 proto: write 0x1234 read 0x-0000001  no answer as AD9910
+       sta: proto_rev=9 rf_sw=0x0 pll_lock=0x0 ifc_mode=0x0 smp_err=0x0 drover=0x0
+   --> dds_lc1_646AUX             urukul2_ch1   declared=AD9912
+       chip_select=5
+       AD9912 proto: prodid=0xFFFF  no answer as AD9912
+       AD9910 proto: write 0x1234 read 0x-0000001  no answer as AD9910
+       sta: proto_rev=9 rf_sw=0x1 pll_lock=0x0 ifc_mode=0x0 smp_err=0x0 drover=0x0
+   --> dds_EMM_mod                urukul3_ch0   declared=AD9912
+       chip_select=4
+       AD9912 proto: prodid=0x0000  no answer as AD9912
+       AD9910 proto: write 0x1234 read 0x00000000  no answer as AD9910
+       sta: proto_rev=9 rf_sw=0x0 pll_lock=0x0 ifc_mode=0x0 smp_err=0x0 drover=0x0
+   --> dds_lc1_848_AOM2           urukul2_ch0   declared=AD9912
+       chip_select=4
+       AD9912 proto: prodid=0xFFFF  no answer as AD9912
+       AD9910 proto: write 0x1234 read 0x-0000001  no answer as AD9910
+       sta: proto_rev=9 rf_sw=0x1 pll_lock=0x0 ifc_mode=0x0 smp_err=0x0 drover=0x0
+   --> dds_646_extraAUX           urukul3_ch2   declared=AD9912
+       chip_select=6
+       AD9912 proto: prodid=0xFFFF  no answer as AD9912
+       AD9910 proto: write 0x1234 read 0x-0000001  no answer as AD9910
+       sta: proto_rev=9 rf_sw=0x0 pll_lock=0x0 ifc_mode=0x0 smp_err=0x0 drover=0x0
+   --> dds_lc1_804switchAOM       urukul3_ch3   declared=AD9912
+       chip_select=7
+       AD9912 proto: prodid=0xFFFF  no answer as AD9912
+       AD9910 proto: write 0x1234 read 0x-0000001  no answer as AD9910
+       sta: proto_rev=9 rf_sw=0x0 pll_lock=0x0 ifc_mode=0x0 smp_err=0x0 drover=0x0
+   --> dds_lc1_622                urukul0_ch0   declared=AD9910
+       chip_select=4
+       AD9912 proto: prodid=0xFFFF  no answer as AD9912
+       AD9910 proto: write 0x1234 read 0x00001234  OK -> this IS an AD9910
+       sta: proto_rev=9 rf_sw=0x8 pll_lock=0x0 ifc_mode=0x0 smp_err=0x0 drover=0x8
+   --> dds_lc1_350                urukul0_ch1   declared=AD9910
+       chip_select=5
+       AD9912 proto: prodid=0xFFFF  no answer as AD9912
+       AD9910 proto: write 0x1234 read 0x00001234  OK -> this IS an AD9910
+       sta: proto_rev=9 rf_sw=0x8 pll_lock=0x0 ifc_mode=0x0 smp_err=0x0 drover=0x8
+   --> dds_lc1_895                urukul0_ch2   declared=AD9910
+       chip_select=6
+       AD9912 proto: prodid=0xFFFF  no answer as AD9912
+       AD9910 proto: write 0x1234 read 0x00001234  OK -> this IS an AD9910
+       sta: proto_rev=9 rf_sw=0x8 pll_lock=0x0 ifc_mode=0x0 smp_err=0x0 drover=0x8
+   --> dds_lc1_646center          urukul1_ch0   declared=AD9910
+       chip_select=4
+       AD9912 proto: prodid=0xFFFF  no answer as AD9912
+       AD9910 proto: write 0x1234 read 0x00001234  OK -> this IS an AD9910
+       sta: proto_rev=9 rf_sw=0x0 pll_lock=0x0 ifc_mode=0x0 smp_err=0x0 drover=0x0
+   --> dds_lc1_646det             urukul1_ch1   declared=AD9910
+       chip_select=5
+       AD9912 proto: prodid=0xFFFF  no answer as AD9912
+       AD9910 proto: write 0x1234 read 0x00001234  OK -> this IS an AD9910
+       sta: proto_rev=9 rf_sw=0x0 pll_lock=0x0 ifc_mode=0x0 smp_err=0x0 drover=0x0
+   --> dds_lc1_646op              urukul0_ch3   declared=AD9910
+       chip_select=7
+       AD9912 proto: prodid=0xFFFF  no answer as AD9912
+       AD9910 proto: write 0x1234 read 0x00001234  OK -> this IS an AD9910
+       sta: proto_rev=9 rf_sw=0x8 pll_lock=0x0 ifc_mode=0x0 smp_err=0x0 drover=0x8
+=== cross-probe done; report file: C:/Users/GS/Desktop/workspace/ControlPrgramm/qmet-src/main_rack/repository/DDS_ID_probe_report.txt ===
