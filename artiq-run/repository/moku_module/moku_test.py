@@ -3,7 +3,7 @@
 流程：RESET_DISARM -> CONFIG_ENABLE -> 等 trigger2 冻结 -> 读回 -> 保存 -> CLEAR_ACK。
 按一次 Ctrl+C 即可（finally 会释放设备所有权）；不要用 taskkill /F 或直接关窗口。
 """
-from moku_pac.moku_average import acquire
+from repository.moku_module.moku_pac.moku_average import acquire
 from artiq.experiment import *
 import datetime
 

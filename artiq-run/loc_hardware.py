@@ -6,8 +6,8 @@ loc_hardware = {
         "type": "dds",
         "kwargs": {
             "default": {
-                "freq": 305e6 ,
-                "attn": 20,
+                "freq": 10e6 ,
+                "attn": 10,
             },
         },
         "description": "for main scan channel",
@@ -27,7 +27,7 @@ loc_hardware = {
 
     "test_dds":{
         "device_db_name": "urukul0_ch0",
-        "type": "dds_9912",
+        "type": "dds",
         "kwargs": {
             "default": {
                 "freq": 10e6 ,
