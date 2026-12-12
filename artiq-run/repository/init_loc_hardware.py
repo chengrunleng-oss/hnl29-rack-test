@@ -28,6 +28,7 @@ class init_loc_hardware(EnvExperiment):
                 except KeyError:
                     raise('no default value')
                 self.ttl_lines.append((dev_db, switch))
+                print(f"ttl: {name}, device_db_name: {device['device_db_name']}, switch: {switch}")
 
 
     def prepare_dds(self):
@@ -48,6 +49,7 @@ class init_loc_hardware(EnvExperiment):
                 except KeyError:
                     raise('no default value')
                 self.dds_lines.append((dev_db, freq, attn, ch))
+                print(f"dds: {name}, device_db_name: {device['device_db_name']}, freq: {freq}, attn: {attn}, ch: {ch}")
 
     # def prepare_dds_9912(self):
     #         for index,name in enumerate(self.loc_hardware):
@@ -76,6 +78,7 @@ class init_loc_hardware(EnvExperiment):
         for ttl, default_switch in self.ttl_lines:
             if default_switch:
                 ttl.on()
+                print()
             else:
                 ttl.off()
             delay(1*ms)

@@ -15,16 +15,12 @@ device_db = {
             "satellite_cpu_targets": {}
         },
     },
-    # "core_log": {
-    #     "type": "controller",
-    #     "host": "localhost",
-    #     "port": 1068,
-    #     "command": (
-    #         "C:/msys64/clang64/bin/python.exe "
-    #         "C:/msys64/test-fx/controllers/aqctl_corelog_legacy.py "
-    #         "-p {port} --bind {bind} " + core_addr
-    #     )
-    # },
+    "core_log": {
+        "type": "controller",
+        "host": "localhost",
+        "port": 1068,
+        "command": "aqctl_corelog -p {port} --bind {bind} " + core_addr
+    },
     "core_moninj": {
         "type": "controller",
         "host": "localhost",
@@ -50,7 +46,6 @@ device_db = {
         "class": "CoreDMA"
     },
     
-
     "i2c_switch0": {
         "type": "local",
         "module": "artiq.coredevice.i2c",
@@ -558,28 +553,28 @@ device_db["ttl3"] = {
 device_db["ttl4"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
-    "class": "TTLInOut",
+    "class": "TTLOut",
     "arguments": {"channel": 0x00001c},
 }
 
 device_db["ttl5"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
-    "class": "TTLInOut",
+    "class": "TTLOut",
     "arguments": {"channel": 0x00001d},
 }
 
 device_db["ttl6"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
-    "class": "TTLInOut",
+    "class": "TTLOut",
     "arguments": {"channel": 0x00001e},
 }
 
 device_db["ttl7"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
-    "class": "TTLInOut",
+    "class": "TTLOut",
     "arguments": {"channel": 0x00001f},
 }
 
@@ -611,163 +606,135 @@ device_db["ttl3_counter"] = {
     "arguments": {"channel": 0x000023},
 }
 
-device_db["ttl4_counter"] = {
-    "type": "local",
-    "module": "artiq.coredevice.edge_counter",
-    "class": "EdgeCounter",
-    "arguments": {"channel": 0x000024},
-}
-
-device_db["ttl5_counter"] = {
-    "type": "local",
-    "module": "artiq.coredevice.edge_counter",
-    "class": "EdgeCounter",
-    "arguments": {"channel": 0x000025},
-}
-
-device_db["ttl6_counter"] = {
-    "type": "local",
-    "module": "artiq.coredevice.edge_counter",
-    "class": "EdgeCounter",
-    "arguments": {"channel": 0x000026},
-}
-
-device_db["ttl7_counter"] = {
-    "type": "local",
-    "module": "artiq.coredevice.edge_counter",
-    "class": "EdgeCounter",
-    "arguments": {"channel": 0x000027},
-}
-
 device_db["ttl8"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x000028},
+    "arguments": {"channel": 0x000024},
 }
 
 device_db["ttl9"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x000029},
+    "arguments": {"channel": 0x000025},
 }
 
 device_db["ttl10"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x00002a},
+    "arguments": {"channel": 0x000026},
 }
 
 device_db["ttl11"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x00002b},
+    "arguments": {"channel": 0x000027},
 }
 
 device_db["ttl12"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x00002c},
+    "arguments": {"channel": 0x000028},
 }
 
 device_db["ttl13"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x00002d},
+    "arguments": {"channel": 0x000029},
 }
 
 device_db["ttl14"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x00002e},
+    "arguments": {"channel": 0x00002a},
 }
 
 device_db["ttl15"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x00002f},
+    "arguments": {"channel": 0x00002b},
 }
 
 device_db["ttl16"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x000030},
+    "arguments": {"channel": 0x00002c},
 }
 
 device_db["ttl17"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x000031},
+    "arguments": {"channel": 0x00002d},
 }
 
 device_db["ttl18"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x000032},
+    "arguments": {"channel": 0x00002e},
 }
 
 device_db["ttl19"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x000033},
+    "arguments": {"channel": 0x00002f},
 }
 
 device_db["ttl20"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x000034},
+    "arguments": {"channel": 0x000030},
 }
 
 device_db["ttl21"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x000035},
+    "arguments": {"channel": 0x000031},
 }
 
 device_db["ttl22"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x000036},
+    "arguments": {"channel": 0x000032},
 }
 
 device_db["ttl23"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x000037},
+    "arguments": {"channel": 0x000033},
 }
 
 device_db["spi_zotino0"] = {
     "type": "local",
     "module": "artiq.coredevice.spi2",
     "class": "SPIMaster",
-    "arguments": {"channel": 0x000038}
+    "arguments": {"channel": 0x000034}
 }
 device_db["ttl_zotino0_ldac"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x000039}
+    "arguments": {"channel": 0x000035}
 }
 device_db["ttl_zotino0_clr"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x00003a}
+    "arguments": {"channel": 0x000036}
 }
 device_db["zotino0"] = {
     "type": "local",
@@ -784,12 +751,12 @@ device_db["led0"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x00003b}
+    "arguments": {"channel": 0x000037}
 }
 
 device_db["led1"] = {
     "type": "local",
     "module": "artiq.coredevice.ttl",
     "class": "TTLOut",
-    "arguments": {"channel": 0x00003c}
+    "arguments": {"channel": 0x000038}
 }
