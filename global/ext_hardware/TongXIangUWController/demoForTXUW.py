@@ -17,12 +17,12 @@ step = 1e5
 
 def main():
     # ---- 基础信息 ----
-    print("\n===== 设备信息 =====")
-    UwSg.query_device_info()
-    Ass_UwSg.query_device_info()
-    freq_list = [3e9, 10e9]
-    power_list = [18,18]
-    UwSg.load_sweep_points(freq_list, power_list)
+    # print("\n===== 设备信息 =====")
+    # UwSg.query_device_info()
+    # Ass_UwSg.query_device_info()
+    # freq_list = [3e9, 10e9]
+    # power_list = [18,18]
+    # UwSg.load_sweep_points(freq_list, power_list)
     
     # ---- ensure_ready ----
     # print("\n===== 就绪检查 =====")
@@ -36,6 +36,24 @@ def main():
     # UwSg.set_output_state(on=False)
     # Ass_UwSg.set_output_state(on=False)
     # print("\n===== 测试完成 =====")
+    delta_freq = 56_543_414.375
+    freq1 = 5_432_112_345.678
+    freq2 = freq1 + delta_freq
+    pow1 = 17
+    pow2 = 10
+
+    UwSg.set_fixed_point_mode()
+    Ass_UwSg.set_fixed_point_mode()
+    UwSg.set_mode(0)
+    Ass_UwSg.set_mode(0)
+    UwSg.set_freq_power(freq1, pow1)
+    Ass_UwSg.set_freq_power(freq2, pow2)
+
+    UwSg.set_output_state(1)
+    Ass_UwSg.set_output_state(1)
+
+    print(UwSg.query_channel_status())
+    Ass_UwSg.query_channel_status()
 
 
 def ensure_all():

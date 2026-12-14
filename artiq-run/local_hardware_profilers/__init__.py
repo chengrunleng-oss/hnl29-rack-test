@@ -4,14 +4,15 @@
 def get_loc_hardware(name):
     if name == "hnl29":
         from .hnl_29_loc_hardware import loc_hardware
-        return loc_hardware
+        # local_hardware = loc_hardware
     else:
-        from .hnl_29_loc_hardware import loc_hardware
-        main = loc_hardware
+        # from .hnl_29_loc_hardware import loc_hardware
+        # main = loc_hardware
         from .extra_loc_hardware import loc_hardware
         extra = loc_hardware
+        # loc_hardware = merge_dicts(main, extra)
 
-    return merge_dicts(main, extra)
+    return loc_hardware
 
 
 def merge_dicts(dict1, dict2):

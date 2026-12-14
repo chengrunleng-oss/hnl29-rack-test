@@ -26,7 +26,7 @@ loc_hardware = {
     },
 
     "test_dds":{
-        "device_db_name": "urukul0_ch0",
+        "device_db_name": "urukul1_ch0",
         "type": "dds",
         "kwargs": {
             "default": {

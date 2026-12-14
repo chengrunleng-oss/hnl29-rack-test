@@ -1,63 +1,63 @@
 loc_hardware = {
 
 # --------------------------------------dds_ch-------------------------------------------------
-    "main_dds":{
-        "device_db_name": "urukul0_ch1",
-        # "type": "dds",
-        # "kwargs": {
-            # "default": {
-            #     "freq": 10e6 ,
-            #     "attn": 10,
-            # },
-        # },
-        # "description": "for main scan channel",
-    },
-
-    # "precise_dds":{
-    #     "device_db_name": "urukul2_ch0",
-    #     "type": "dds_9912",
-    #     "kwargs": {
-    #         "default": {
-    #             "freq": 305e6 ,
-    #             "attn": 0,
-    #         },
-    #     },
-    #     "description": "for precise scan channel",        
-    # },
-
-    # "test_dds":{
+    # "main_dds":{
     #     "device_db_name": "urukul0_ch0",
-    #     "type": "dds",
+    #     # "type": "dds",
     #     "kwargs": {
     #         "default": {
-    #             "freq": 10e6 ,
+    #             "freq": 20.123456789e6 ,
     #             "attn": 0,
     #         },
     #     },
-    #     "description": "for test scan channel",        
+    #     "description": "for main scan channel",
     # },
-# ------------------------------------dds_swi------------------------------------------------
-    "main_dds_ttl":{
-        # "device_db_name": "ttl_urukul0_sw3",
-        # "type": "ttl",
+
+    "precise_dds":{
+        "device_db_name": "urukul2_ch0",
+        "type": "dds_9912",
         "kwargs": {
-            "default":{ 
-                "switch": False,
+            "default": {
+                "freq": 50.123456789876e6 ,
+                "attn": 0,
             },
         },
-        # "description": "for main scan channel switch",
+        "description": "for precise scan channel",        
     },
 
-#     "precise_dds_ttl":{
-#         "device_db_name": "ttl_urukul2_sw0",
-#         "type": "ttl",
-#         "kwargs": {
-#             "default":{ 
-#                 "switch": True,
-#             },
-#         },
-#         "description": "for precise scan channel switch",
-#     },
+    "test_dds":{
+        "device_db_name": "urukul1_ch0",
+        "type": "dds",
+        "kwargs": {
+            "default": {
+                "freq": 10e6 ,
+                "attn": 0,
+            },
+        },
+        "description": "for test scan channel",        
+    },
+# ------------------------------------dds_swi------------------------------------------------
+    # "main_dds_ttl":{
+    #     "device_db_name": "ttl_urukul0_sw0",
+    #     # "type": "ttl",
+    #     "kwargs": {
+    #         "default":{ 
+    #             "switch": True,
+    #         },
+    #     },
+    #     "description": "for main scan channel switch",
+    # },
+
+    "precise_dds_ttl":{
+        "device_db_name": "ttl_urukul2_sw0",
+        "type": "ttl",
+        "kwargs": {
+            "default":{ 
+                "switch": True,
+            },
+        },
+        "description": "for precise scan channel switch",
+    },
 
 #     "test_dds_ttl":{
 #         "device_db_name": "ttl_urukul0_sw0",

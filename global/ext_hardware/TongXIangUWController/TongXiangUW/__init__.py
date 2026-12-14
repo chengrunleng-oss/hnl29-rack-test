@@ -11,7 +11,7 @@ try:
     _CFG = _ext_hw['TongXiangUW']
 except (ImportError, KeyError):
     _CFG = {
-        'local_ip': '192.168.1.117',
+        'local_ip': '192.168.1.200',
         'local_port': 60002,
         'dev_ip': '192.168.1.123',
         'dev_port': 60001,
